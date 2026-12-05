@@ -1,0 +1,119 @@
+:root {
+    --mz-primary: #dc2626;
+    --mz-primary-dark: #991b1b;
+    --mz-dark: #0f172a;
+    --mz-slate: #1e293b;
+    --mz-bg: #f8fafc;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+    background-color: var(--mz-bg);
+    color: #1e293b;
+}
+
+.mz-hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #7f1d1d 100%);
+    color: #ffffff;
+    border-radius: 1rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.mz-hero::after {
+    content: '';
+    position: absolute;
+    right: -60px;
+    top: -60px;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: rgba(220, 38, 38, 0.18);
+    pointer-events: none;
+}
+
+.mz-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.85rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+}
+
+.mz-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.09);
+}
+
+.mz-moto-img {
+    height: 210px;
+    width: 100%;
+    object-fit: cover;
+    background-color: #0f172a;
+}
+
+.mz-badge-discount {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #dc2626;
+    color: #fff;
+    font-weight: 700;
+    padding: 0.35rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    box-shadow: 0 4px 10px rgba(220, 38, 38, 0.35);
+}
+
+.mz-sidebar {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+    color: #cbd5e1;
+}
+
+.mz-sidebar .nav-link {
+    color: #cbd5e1;
+    border-radius: 0.5rem;
+    padding: 0.65rem 0.9rem;
+    margin-bottom: 0.2rem;
+    font-weight: 500;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.mz-sidebar .nav-link:hover,
+.mz-sidebar .nav-link.active {
+    background-color: rgba(220, 38, 38, 0.18);
+    color: #ffffff;
+}
+
+.mz-sidebar .nav-link.active {
+    border-left: 3px solid #ef4444;
+}
+
+.mz-stat-card {
+    border: none;
+    border-radius: 0.85rem;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+}
+
+.mz-spec-row:nth-child(odd) {
+    background-color: #f8fafc;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+}
+
+#mz-nav-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    width: 0;
+    background: linear-gradient(90deg, #ef4444, #f97316);
+    z-index: 9999;
+    transition: width 0.25s ease, opacity 0.2s ease;
+    opacity: 0;
+    pointer-events: none;
+}

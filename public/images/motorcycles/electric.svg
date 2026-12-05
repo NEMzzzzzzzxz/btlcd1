@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="ev" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <ellipse cx="320" cy="335" rx="205" ry="18" fill="#000" opacity="0.45"/>
+  <circle cx="185" cy="278" r="52" fill="none" stroke="#334155" stroke-width="16"/>
+  <circle cx="185" cy="278" r="36" fill="none" stroke="#34d399" stroke-width="4"/>
+  <circle cx="458" cy="278" r="52" fill="none" stroke="#334155" stroke-width="16"/>
+  <circle cx="458" cy="278" r="36" fill="none" stroke="#34d399" stroke-width="4"/>
+  <path d="M150 210 Q180 158 278 168 L322 238 L398 236 L418 138 L462 178 L448 248 L220 260 Z" fill="url(#ev)"/>
+  <path d="M170 168 Q228 152 288 168 L272 185 L178 185 Z" fill="#0f172a"/>
+  <circle cx="442" cy="126" r="10" fill="#a7f3d0"/>
+  <!-- Lightning Bolt -->
+  <polygon points="315,180 302,205 316,205 308,228 332,198 318,198" fill="#fef08a"/>
+  <text x="32" y="48" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" opacity="0.85">ELECTRIC SMART MOTO</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <ellipse cx="320" cy="335" rx="220" ry="18" fill="#000" opacity="0.45"/>
+  <!-- Rear & Front Wheels -->
+  <circle cx="170" cy="270" r="62" fill="none" stroke="#334155" stroke-width="18"/>
+  <circle cx="170" cy="270" r="46" fill="none" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="170" cy="270" r="14" fill="#ef4444"/>
+  <circle cx="475" cy="270" r="62" fill="none" stroke="#334155" stroke-width="18"/>
+  <circle cx="475" cy="270" r="46" fill="none" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="475" cy="270" r="14" fill="#ef4444"/>
+  <!-- Swingarm & Fork -->
+  <path d="M170 270 L285 250 L315 190" stroke="#64748b" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M475 270 L410 140" stroke="#cbd5e1" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- Exhaust -->
+  <path d="M275 265 L145 255 L130 238 L220 248" fill="#94a3b8"/>
+  <!-- Sport Fairing & Tank -->
+  <path d="M145 170 L245 182 L310 155 L415 140 L455 185 L395 235 L295 238 L255 195 Z" fill="url(#body)"/>
+  <!-- Engine block -->
+  <rect x="285" y="210" width="80" height="52" rx="10" fill="#475569"/>
+  <!-- Seat & Windshield -->
+  <path d="M175 168 Q225 182 280 175 L255 162 Z" fill="#0f172a"/>
+  <path d="M415 140 L445 112 L420 120 Z" fill="#38bdf8" opacity="0.7"/>
+  <!-- Headlight -->
+  <polygon points="445,165 470,175 445,186" fill="#fef08a"/>
+  <text x="32" y="48" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" opacity="0.85">SPORT / SUPERBIKE</text>
+</svg>
